@@ -87,5 +87,4 @@ for model in [LinearRegression(), RandomForestRegressor(random_state=42)]:
 ## Author
 
 **Suchi Upadhyay**
-B.Sc. Data Science & AI, JSPM University, Pune
 [GitHub](https://github.com/Suchiwebdevx) | [LinkedIn](https://www.linkedin.com/in/suchi-upadhayay-6278b3422)
